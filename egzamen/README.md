@@ -55,7 +55,11 @@ egzamen/
     ├── sweater.jpg
     ├── sweatshirt.jpg
     ├── jacket.jpg
-    └── set.jpg
+    ├── set.jpg
+    ├── trousers.jpg
+    ├── green-sweater.jpg
+    ├── blue-jacket.jpg
+    └── navy-sweatshirt.jpg
 ```
 
 ## Запуск локально
