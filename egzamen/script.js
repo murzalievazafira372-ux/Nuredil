@@ -3,7 +3,11 @@ const products = [
   { id: 2, name: "Серый джемпер", category: "top", size: "S–XXL", price: 2200, description: "Мягкий повседневный джемпер серого цвета.", image: "images/sweater.jpg" },
   { id: 3, name: "Синий свитшот", category: "top", size: "S–XL", price: 2800, description: "Свободный свитшот для комфортного образа.", image: "images/sweatshirt.jpg" },
   { id: 4, name: "Спортивная куртка", category: "outerwear", size: "S–XL", price: 3800, description: "Лёгкая куртка в синем и сером цвете.", image: "images/jacket.jpg" },
-  { id: 5, name: "Белый костюм", category: "bottom", size: "S–XL", price: 4600, description: "Современный комплект из куртки и брюк.", image: "images/set.jpg" }
+  { id: 5, name: "Белый костюм", category: "bottom", size: "S–XL", price: 4600, description: "Современный комплект из куртки и брюк.", image: "images/set.jpg" },
+  { id: 6, name: "Тёмно-синие штаны", category: "bottom", size: "S–XL", price: 2600, description: "Свободные тёмно-синие брюки на каждый день.", image: "images/trousers.jpg" },
+  { id: 7, name: "Светлый джемпер", category: "top", size: "S–XL", price: 3200, description: "Мягкий светло-зелёный джемпер с молнией.", image: "images/green-sweater.jpg" },
+  { id: 8, name: "Синяя куртка", category: "outerwear", size: "S–XL", price: 4200, description: "Стильная тёмно-синяя куртка свободного кроя.", image: "images/blue-jacket.jpg" },
+  { id: 9, name: "Тёмно-синий свитшот", category: "top", size: "S–XL", price: 3500, description: "Тёплый тёмно-синий свитшот с воротом на молнии.", image: "images/navy-sweatshirt.jpg" }
 ];
 
 let activeCategory = "all";
