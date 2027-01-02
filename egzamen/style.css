@@ -143,6 +143,14 @@ body.dark-mode .btn-outline-dark { color: var(--text); border-color: var(--text)
 .price { color: var(--accent); font-size: 1.2rem; font-weight: 800; }
 .product-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 0.75rem; }
 .product-actions .price { margin-right: auto; }
+.product-actions .cart-btn {
+  flex: 1 1 100%;
+  min-height: 48px;
+  justify-content: center;
+  margin-top: 0.25rem;
+  font-size: 1rem;
+  font-weight: 700;
+}
 .fav-btn.is-fav { background: var(--accent); border-color: var(--accent); color: #fff; }
 .empty-text { grid-column: 1 / -1; color: var(--muted); text-align: center; }
 
@@ -169,6 +177,12 @@ body.dark-mode .btn-outline-dark { color: var(--text); border-color: var(--text)
   gap: 1rem;
   margin-top: 1.25rem;
   font-size: 1.15rem;
+}
+#checkoutButton {
+  min-width: 180px;
+  min-height: 52px;
+  font-size: 1rem;
+  font-weight: 700;
 }
 
 .contact-wrap { display: flex; flex-direction: column; max-width: 640px; }
