@@ -145,6 +145,7 @@ document.addEventListener("click", (event) => {
     }
     localStorage.setItem("nuredilCart", JSON.stringify(cart));
     renderCart();
+    document.getElementById("cart").scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
   const favoriteButton = event.target.closest(".fav-btn");
